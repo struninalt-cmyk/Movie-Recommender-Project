@@ -1,0 +1,10 @@
+# Data and databases: download or rebuild these, don't commit them
+data/
+*.db
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+.venv/
